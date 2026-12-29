@@ -1,0 +1,6 @@
+.DS_Store
+*.app
+dist/
+# 个人数据绝不入库
+knowledge*.json
+人物关系档案*.md
